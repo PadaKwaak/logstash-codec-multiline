@@ -21,6 +21,20 @@ Need help? Try #logstash on freenode IRC or the https://discuss.elastic.co/c/log
 
 ### 1. Plugin Developement and Testing
 
+#### Docker build environment
+
+- Build the Docker image:
+
+```sh
+docker build . -t logstash:8.19.27-plugin-builder
+```
+
+- Run Docker container with this folder mapped into `/plugin` folder:
+
+```sh
+docker run -v .:/plugin:rw --rm -it logstash:8.19.27-plugin-builder bash
+```
+
 #### Code
 - To get started, you'll need JRuby with the Bundler gem installed.
 
