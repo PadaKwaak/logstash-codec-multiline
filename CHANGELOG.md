@@ -1,3 +1,6 @@
+## 3.1.2.1
+  - Add event sequencer functionality
+
 ## 3.1.2
   - Fix: periodic runner fails to stop and prevent pipeline shutdown [#72](https://github.com/logstash-plugins/logstash-codec-multiline/pull/72)
 
